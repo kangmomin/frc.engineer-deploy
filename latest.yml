@@ -1,8 +1,8 @@
-version: 4.64.1
+version: 4.65.0
 files:
   - url: Minmo-Driver-Pack-Setup.exe
-    sha512: eVwJUkQBPNRpr2Onf2bIc61ryg11krvS22TM9+ES0TfizwKzypdo5EndzBDLrBppRjtxL3ApEbMgoKxRSWUukw==
-    size: 121758347
+    sha512: FWy65i+d58B1LWd3xlvruzo77Hq40OCrO2FkCnNmKfRZNoTQit771KETabfKQoQV32yt0FVkmFi90uoBDsjqRA==
+    size: 130928420
 path: Minmo-Driver-Pack-Setup.exe
-sha512: eVwJUkQBPNRpr2Onf2bIc61ryg11krvS22TM9+ES0TfizwKzypdo5EndzBDLrBppRjtxL3ApEbMgoKxRSWUukw==
-releaseDate: '2026-11-02T06:36:21.934Z'
+sha512: FWy65i+d58B1LWd3xlvruzo77Hq40OCrO2FkCnNmKfRZNoTQit771KETabfKQoQV32yt0FVkmFi90uoBDsjqRA==
+releaseDate: '2026-12-12T20:55:20.762Z'
